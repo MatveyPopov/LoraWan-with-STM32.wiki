@@ -13,3 +13,4 @@
 ## 6.)Наслаждаемся процессом)
 P.S. 
 Использовался китайский ST-Link V.2
+Полезная ссылка: https://community.particle.io/t/tutorial-using-eclipse-st-link-v2-openocd-to-debug/10042
